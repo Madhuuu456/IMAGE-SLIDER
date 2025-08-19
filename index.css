@@ -1,0 +1,43 @@
+body{
+    background-color: black;
+
+}
+.slider{
+    width: 100%;
+    margin-top: 10%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+}
+.slider img{
+    width: 450px;
+    height: 450px;
+    display: none;
+}
+img.displaySlide{
+    display: block;
+    animation-name: fade; 
+    animation-duration: 1.5s; 
+}
+.slider button{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 2rem;
+    padding: 10px 15px;
+    background-color: hwb(0 0% 100%);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.prev{
+    left: 0;
+}
+.next{
+    right: 0;
+}
+@keyframes fade {
+    from {opacity: .5;}
+    to {opacity: 1;}
+    
+}
